@@ -36,3 +36,19 @@
 - In a terminal, run `pipenv install`
 - That's it I guess...
 
+# Other steps to make your life easier
+
+## Recommended VSCode configurations
+
+I would really recommend disabling the Django extension by default mostly due to it hijacking control over all `.html` files. You can enable it only for one workspace by clicking the dropdown arrow beside "Enable" and clicking "Enable (workspace).
+
+Also, if you navigate to your `settings.json` (<kbd>ctrl</kbd>+<kbd>,</kbd>, then click on the paper icon on the top right), you can add the following snippet to re-enable Emmet while editing Django templates
+
+```json
+    "emmet.includeLanguages": {
+        "django-html": "html"
+    },
+```
+
+
+
