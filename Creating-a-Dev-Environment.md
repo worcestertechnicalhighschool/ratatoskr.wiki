@@ -3,6 +3,7 @@
 ## Tools
 
 - [Visual Studio Code](https://aka.ms/vscode) (recommended code editor, but if you are truly insane you can use [vim](https://github.com/vim/vim) lmao)
+- [Python](https://www.python.org) (we do a little python)
 - [pipenv](https://pypi.org/project/pipenv/) (virtual environments)
 - [git](https://git-scm.com/) (version control)
 - [GitHub CLI](https://cli.github.com/) (github authorization)
@@ -37,6 +38,7 @@
 
 ## Step 3: Setup the server
 
+- `pipenv shell` (do this every time you want to run the server)
 - `cd ./ratatoskr`
 - `python manage.py migrate`
 - `python manage.py initsocialapp`
