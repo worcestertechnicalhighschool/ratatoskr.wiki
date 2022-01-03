@@ -28,4 +28,23 @@ Each template path should be named as such:
 
 Returns the sum of a and b 
 
+# Example of class documentation
+
+## class Animal
+
+Describes an animal or something idk
+
+### Properties
+
+name: string
+age: float
+sound: string
+
+### Methods
+
+## Animal.make_sound() -> None
+
+Makes the animal make a sound
+
+
 
