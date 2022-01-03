@@ -16,10 +16,9 @@ Each class should be in it's own page, name like:
 
 - ratatoskr.app.models.Schedule
 
-Each template path should be named as such:
+Template paths use backslash, as we can't use forward slash for our page names:
 
-- app/layouts
-- app/pages
+- app\layouts\base.html
 
 # What to document:
 
