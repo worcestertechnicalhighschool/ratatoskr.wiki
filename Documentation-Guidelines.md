@@ -20,7 +20,7 @@ Each template path should be named as such:
 
 - Classes (and it's methods and properties)
 - Functions
-- Templates
+- Layout Templates
 
 # Example of function documentation:
 
@@ -36,9 +36,9 @@ Describes an animal or something idk
 
 ## Properties
 
-name: string
-age: float
-sound: string
+- name: string
+- age: float
+- sound: string
 
 ## Methods
 
@@ -46,5 +46,15 @@ sound: string
 
 Makes the animal make a sound
 
+# Example of Layout Template documentation
 
+# app/layouts/base.html
+
+## block head
+
+Additional content in head
+
+## block body
+
+Body content
 
