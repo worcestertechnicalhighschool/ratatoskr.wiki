@@ -8,7 +8,7 @@
 
 ## Tools
 
-- [Visual Studio Code](https://aka.ms/vscode)
+- [Visual Studio Code](https://aka.ms/vscode) (recommended code editor, but if you are truly insane you can use [vim](https://github.com/vim/vim) lmao)
 - [pipenv](https://pypi.org/project/pipenv/) (virtual environments)
 - [git](https://git-scm.com/) (version control)
 - [GitHub CLI](https://cli.github.com/) (github authorization)
