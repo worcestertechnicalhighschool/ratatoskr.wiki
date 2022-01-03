@@ -30,7 +30,7 @@ Returns the sum of a and b
 
 # Example of class documentation
 
-## class Animal
+# class Animal
 
 Describes an animal or something idk
 
