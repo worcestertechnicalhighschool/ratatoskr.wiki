@@ -15,3 +15,22 @@
 ## Things to do before setting up
 
 - Make sure you are logged in to GitHub via GitHub CLI. To do this, run `gh auth login` in a terminal and follow the steps.
+
+## Tips
+
+- You can open a PowerShell terminal in a directory by pressing <kbd>shift</kbd>+<kbd>right-click</kbd> and selecting "Open in Powershell terminal" in the right click prompt. This option is not shown when right clicking normally.
+- In VSCode, to open an integrated terminal you can press <kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>`</kbd>.
+
+# Setting up a Dev Environment
+
+## Step 1: Clone the repo
+
+- Open up a terminal then navigate to your preferred directory
+- Run `git clone https://github.com/worcestertechnicalhighschool/ratatoskr.git`
+- Run `cd ./ratatoskr`
+- Run `code .` to open VSCode in the current directory
+
+## Step 2
+
+- In an integrated
+
