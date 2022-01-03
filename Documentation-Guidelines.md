@@ -24,7 +24,7 @@ Each template path should be named as such:
 
 # Example of function documentation:
 
-## add(a: int | float, b: int | float) -> int | float
+## add(a: int, b: int) -> int
 
 Returns the sum of a and b 
 
