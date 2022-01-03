@@ -27,6 +27,10 @@ Each template path should be named as such:
 - Functions
 - Layout Templates
 
+# Guidelines
+
+- Write
+
 # Example of function documentation:
 
 ## add(a: int, b: int) -> int
