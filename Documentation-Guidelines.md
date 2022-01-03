@@ -34,13 +34,13 @@ Returns the sum of a and b
 
 Describes an animal or something idk
 
-### Properties
+## Properties
 
 name: string
 age: float
 sound: string
 
-### Methods
+## Methods
 
 ## Animal.make_sound() -> None
 
