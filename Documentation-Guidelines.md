@@ -22,3 +22,10 @@ Each template path should be named as such:
 - Functions
 - Templates
 
+# Example of function documentation:
+
+## add(a: int | float, b: int | float) -> int | float
+
+Returns the sum of a and b 
+
+
