@@ -34,7 +34,16 @@
 ## Step 2: Setup a virtual environment
 
 - In a terminal, run `pipenv install`
-- That's it I guess...
+
+## Step 3: Setup the server
+
+- `cd ./ratatoskr`
+- `python manage.py migrate`
+- `python manage.py initsocialapp`
+
+## Step 4: Run the server
+
+- `python manage.py runserver`
 
 # Other steps to make your life easier
 
