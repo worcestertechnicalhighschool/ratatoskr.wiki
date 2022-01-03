@@ -1,5 +1,7 @@
 # Layout app/layouts/base.html
 
+Base layout for every page in this darn app
+
 ## block title
 
 Title of the page
