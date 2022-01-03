@@ -8,6 +8,7 @@
 
 ## Tools
 
+- [Visual Studio Code](https://aka.ms/vscode)
 - [pipenv](https://pypi.org/project/pipenv/) (virtual environments)
 - [git](https://git-scm.com/) (version control)
 - [GitHub CLI](https://cli.github.com/) (github authorization)
@@ -30,7 +31,8 @@
 - Run `cd ./ratatoskr`
 - Run `code .` to open VSCode in the current directory
 
-## Step 2
+## Step 2: Setup a virtual environment
 
-- In an integrated
+- In a terminal, run `pipenv install`
+- That's it I guess...
 
