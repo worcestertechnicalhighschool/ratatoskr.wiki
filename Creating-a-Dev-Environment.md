@@ -59,5 +59,7 @@ Also, if you navigate to your `settings.json` (<kbd>ctrl</kbd>+<kbd>,</kbd>, the
     },
 ```
 
+If intellisense is reporting unresolved imports, you have to switch your Python environment to the virtual environment. Do this by clicking the Python version on the bottom left and select the virtual environment.
+
 
 
