@@ -1,12 +1,14 @@
-# class ratatoskr.app.management.commands.initsocialapp.Command
+# Command initsocialapp
 
-Command line tool for setting up socialapp logins for the app without having to use the Django Admin panel
+## Usage
 
-# Methods
+`python manage.py initsocialapp`
 
-## handle(self, *args, **options)
+## Description
 
-Functionality for the command. Prompts the user for the needed keys to setup socialapp logins. Nothing will be written or overwritten until the user says yes to the final prompt.
+Command line tool for setting up socialapp logins for the app without having to use the Django Admin panel.
+
+Prompts the user for the needed keys to setup socialapp logins. Nothing will be written or overwritten until the user says yes to the final prompt.
 
 The command asks for:
 
