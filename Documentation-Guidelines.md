@@ -20,6 +20,10 @@ Template paths use backslash, as we can't use forward slash for our page names:
 
 - app\layouts\base.html
 
+Management commands should be named like:
+
+- Command commandname
+
 # What to document:
 
 - Classes (and it's methods and properties)
