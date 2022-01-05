@@ -47,6 +47,11 @@
 
 - `python manage.py runserver`
 
+## Step 4.5: Debugging the app
+
+- Debugging is already configured for VSCode. All you have to do is press the run button on the debug tab.
+- If you have another preferred IDE, you can configure debugging yourself.
+
 # Other steps to make your life easier
 
 ## Recommended VSCode configurations
