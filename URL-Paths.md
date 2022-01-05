@@ -1,21 +1,26 @@
 # URL Paths
 
-## /
+## App
+
+### /
 
 Index page.
+## Admin
 
-## /admin
+### /admin
 
 Django admin.
 
-## /accounts/google/login
+## Authorization and Accounts
+
+### /accounts/google/login
 
 Google login url.
 
-## /accounts/google/callback
+### /accounts/google/callback
 
 Callback url for Google login.
 
-## /logout
+### /logout
 
 Logout path.
