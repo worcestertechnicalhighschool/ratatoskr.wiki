@@ -24,6 +24,10 @@ Management commands should be named like:
 
 - Command commandname
 
+Inclusion tags should be named like:
+
+- Component component_name
+
 # What to document:
 
 - Classes (and it's methods and properties)
