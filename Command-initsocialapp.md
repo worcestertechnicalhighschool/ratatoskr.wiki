@@ -19,7 +19,7 @@ The command asks for:
 
 Domain name and Domain Display Name is the IP for home by default. This is for developer convenience when working in a dev environment.
 
-After prompting the user for all the needed information, the command will echo all the information given to the command and then ask the user if the information looks write. Upon saying yes, the configuration will be written to the database.
+After prompting the user for all the needed information, the command will echo all the information given to the command and then ask the user if the information looks right. Upon saying yes, the configuration will be written to the database.
 
 Nothing is written to the database until the user says yes to the final prompt.
 
