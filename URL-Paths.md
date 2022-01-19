@@ -6,7 +6,7 @@
 
 Index page.
 
-### /create-schedule/
+### /create-schedule
 
 Schedule creation form. Requires Staff+ Authorization.
 
