@@ -26,12 +26,6 @@ Management commands should be named like:
 
 - Command commandname
 
-# What to document:
-
-- Classes (and it's methods and properties)
-- Functions
-- Layout Templates
-
 # Guidelines
 
 - Write
