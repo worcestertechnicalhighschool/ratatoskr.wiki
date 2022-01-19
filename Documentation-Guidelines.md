@@ -1,8 +1,10 @@
 # What needs to be documented
 
-Every module that we write code in. This includes ratatoskr.app.models and other modules like that.
-Every class should have it's own page.
-We should also document our templates too. Each template path should have it's own documentation path, for instance 'app/layouts'.
+- Classes
+- Components
+- Management Commands
+- Layout Templates
+- URL Endpoints
 
 # Naming each page
 
