@@ -1,7 +1,7 @@
 # What needs to be documented
 
 - Classes
-- Components
+- Inclusion Tags (aka Components)
 - Management Commands
 - Layout Templates
 - URL Endpoints
@@ -25,10 +25,6 @@ Template paths use backslash, as we can't use forward slash for our page names:
 Management commands should be named like:
 
 - Command commandname
-
-Inclusion tags should be named like:
-
-- Component component_name
 
 # What to document:
 
