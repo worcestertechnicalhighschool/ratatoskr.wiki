@@ -26,14 +26,12 @@ Management commands should be named like:
 
 - Command commandname
 
-***
 # Example of function documentation:
 ***
 ## add(a: int, b: int) -> int
 
 Returns the sum of a and b 
 
-***
 # Example of class documentation
 ***
 
@@ -53,7 +51,6 @@ Describes an animal or something idk
 
 Makes the animal make a sound
 
-***
 # Example of Layout Template documentation
 ***
 
