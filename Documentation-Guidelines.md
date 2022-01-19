@@ -37,7 +37,7 @@ Returns the sum of a and b
 
 # class Animal
 
-Describes an animal or something idk
+Describes an animal
 
 ## Properties
 
