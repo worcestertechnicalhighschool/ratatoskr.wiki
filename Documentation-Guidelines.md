@@ -1,6 +1,7 @@
 # What needs to be documented
 
 - Classes
+- Modules
 - Inclusion Tags (aka Components)
 - Management Commands
 - Layout Templates
