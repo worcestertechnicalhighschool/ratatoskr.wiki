@@ -64,3 +64,15 @@ Additional content in head
 
 Body content
 
+# Example of Command documentation
+***
+
+# Command helloworld
+
+## Usage
+
+`python manage.py helloworld`
+
+## Description
+
+Prints "Hello World" into the console. If the world ended, behavior is undefined.
