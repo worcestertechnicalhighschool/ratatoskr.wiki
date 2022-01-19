@@ -10,7 +10,7 @@ Index page.
 
 Schedule creation form. Requires Staff+ Authorization.
 
-### /schedule/<int:schedule_id>
+### /schedule/\<int:schedule_id\>
 
 Schedule viewing page.
 
