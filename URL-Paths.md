@@ -5,6 +5,15 @@
 ### /
 
 Index page.
+
+### /create-schedule/
+
+Schedule creation form. Requires Staff+ Authorization.
+
+### /schedule/<int:schedule_id>
+
+Schedule viewing page.
+
 ## Admin
 
 ### /admin
