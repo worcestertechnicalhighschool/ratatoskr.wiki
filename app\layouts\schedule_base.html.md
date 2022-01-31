@@ -1,0 +1,14 @@
+# Layout app/layouts/schedule_base.html
+
+Extends app/layouts/base.html\
+
+Base template for schedule pages
+
+## block schedule_head
+
+Head of the schedule card
+
+## block schedule_body
+
+Body of the schedule card
+
