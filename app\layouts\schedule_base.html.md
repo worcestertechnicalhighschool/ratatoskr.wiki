@@ -1,6 +1,6 @@
 # Layout app/layouts/schedule_base.html
 
-Extends app/layouts/base.html\
+Extends app/layouts/base.html
 
 Base template for schedule pages
 
