@@ -12,7 +12,11 @@ Schedule creation form. Requires Staff+ Authorization.
 
 ### /schedule/\<int:schedule_id\>
 
-Schedule viewing page.
+Schedule viewing page. Lists out all dates for available timeslots.
+
+### /schedule/\<int:schedule_id\>/\<datetime:date\>
+
+Schedule timeslot viewing page for the given date.
 
 ## Admin
 
