@@ -2,7 +2,7 @@
 
 Extends app/layouts/base.html
 
-Base template for schedule pages
+Base template for schedule pages.
 
 ## block schedule_head
 
