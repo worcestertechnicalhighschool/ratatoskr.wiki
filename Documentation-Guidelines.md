@@ -6,6 +6,7 @@
 - Management Commands
 - Layout Templates
 - URL Endpoints
+- Unit Tests
 
 # Naming each page
 
