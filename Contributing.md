@@ -2,10 +2,9 @@
 
 Prerequisite: [Creating a Dev Environment](Creating-a-Dev-Environment)
 
-## Step 0: Find an issue
+# Things to know:
 
-You can either find an issue in the issues tab, or in one of our projects in the Projects tab. 
-A project is basically just a kanban board to sort issues.
+- All of the things we need to do are put in as issues in our GitHub. We usually sort those issues into a project and/or a milestone. For example: The [MVP milestone](https://github.com/worcestertechnicalhighschool/ratatoskr/milestone/1) and the [MVP project](https://github.com/worcestertechnicalhighschool/ratatoskr/projects/1).
 
 ## Step 1: Make a fork
 
