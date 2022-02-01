@@ -6,9 +6,15 @@ Base template for schedule pages.
 
 ## block schedule_head
 
-Head of the schedule card
+Head of the schedule card.
 
 ## block schedule_body
 
-Body of the schedule card
+Body of the schedule card.
+Provides a v-scope:
+```javascript
+{
+    counter: 0
+}
+```
 
