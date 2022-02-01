@@ -1,6 +1,6 @@
 # Contributing
 
-Prerequisite: [Creating a Dev Environment](Creating-a-Dev-Environment)
+Prerequisite: [[Creating a Dev Environment]]
 
 # Things to know:
 
