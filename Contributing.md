@@ -4,7 +4,7 @@ Prerequisite: [Creating a Dev Environment](Creating-a-Dev-Environment)
 
 # Things to know:
 
-- All of the things we need to do are put in as issues in our GitHub. We usually sort those issues into a project and/or a milestone. For example: The [MVP milestone](https://github.com/worcestertechnicalhighschool/ratatoskr/milestone/1) and the [MVP project](https://github.com/worcestertechnicalhighschool/ratatoskr/projects/1).
+- All of the things we need to do are put in as issues in our GitHub. We usually sort those issues into a project or a milestone. For example: The [MVP milestone](https://github.com/worcestertechnicalhighschool/ratatoskr/milestone/1) and the [MVP project](https://github.com/worcestertechnicalhighschool/ratatoskr/projects/1).
 
 ## Step 1: Make a fork
 
