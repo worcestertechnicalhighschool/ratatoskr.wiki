@@ -2,6 +2,11 @@
 
 Prerequisite: [Creating a Dev Environment](Creating-a-Dev-Environment)
 
+## Step 0: Find an issue
+
+You can either find an issue in the issues tab, or in one of our projects in the Projects tab. 
+A project is basically just a kanban board to sort issues.
+
 ## Step 1: Make a fork
 
 Top right corner of the GitHub page, click the fork button. This will create a fork on your personal GitHub account.
