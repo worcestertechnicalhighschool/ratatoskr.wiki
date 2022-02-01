@@ -21,3 +21,8 @@ You don't need to branch off `master`. We do `master` only 'round these parts.
 ## Step 4: Make a pull request
 
 Protip: If you put something like `Resolves #45` or whatever the issue ID is in your PR's message, upon merging the pull request, the issue will be automatically closed. 
+
+## Step 5: Document features if you can
+
+If you don't know how you should document your features, you could look at other documentation or look at [Documentation Guidelines](Documentation-Guidelines)
+
