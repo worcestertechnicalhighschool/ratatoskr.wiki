@@ -12,7 +12,8 @@ Head of the schedule card.
 
 Body of the schedule card. 
 
-Provides a v-scope:\
+Provides a v-scope:
+
 ```javascript
 { counter: 0 }
 ```
