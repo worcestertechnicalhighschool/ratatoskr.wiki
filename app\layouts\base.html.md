@@ -4,7 +4,7 @@ Base layout for every page in this darn app
 
 ## block title
 
-Title of the page
+Title of the page. Will be prefixed with `"Ratatoskr - "`
 
 ## block head
 
