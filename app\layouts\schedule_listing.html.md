@@ -8,8 +8,17 @@ Base template for schedule listing pages. Handles logic for schedule management.
 
 Head of the schedule card.
 
-## block schedule_card
+## block schedule_body
 
-Block that wraps around schedule_body so that it can be overwritten.
+Body of the schedule. Provides the following v-scope:
+
+```javascript
+{
+    checked: Array.from(document.querySelectorAll('#timeslot-body input[type=checkbox]'))
+                        .filter(x => x.checked)
+                        .length,
+    shiftClicked: []
+}
+```
 
 
