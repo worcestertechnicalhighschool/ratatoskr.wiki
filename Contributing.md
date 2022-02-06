@@ -24,5 +24,5 @@ Protip: If you put something like `Resolves #45` or whatever the issue ID is in 
 
 ## Step 5: Document features if you can
 
-If you don't know how you should document your features, you could look at other documentation or look at [Documentation Guidelines](Documentation-Guidelines)
+If you don't know how you should document your features, you could look at other documentation or look at [[Documentation Guidelines]]
 
