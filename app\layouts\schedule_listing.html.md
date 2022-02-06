@@ -15,8 +15,8 @@ Body of the schedule. Provides the following v-scope:
 ```javascript
 {
     checked: Array.from(document.querySelectorAll('#timeslot-body input[type=checkbox]'))
-                        .filter(x => x.checked)
-                        .length,
+                  .filter(x => x.checked)
+                  .length,
     shiftClicked: []
 }
 ```
