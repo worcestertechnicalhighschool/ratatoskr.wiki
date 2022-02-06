@@ -1,5 +1,7 @@
 # app.models
 
+All the models for our app. [Diagram](https://drive.google.com/file/d/1qi_vTKZiCYRzfoPfr2aJXTyHYvfwYq6p/view?usp=sharing)
+
 ## class Schedule(django.db.models.Model)
 
 ### Properties
