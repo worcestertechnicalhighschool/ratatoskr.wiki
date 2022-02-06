@@ -40,7 +40,7 @@ Creates a new schedule using the data given then redirects the user to the newly
 ## schedule(request, schedule_id)
 ### /schedule/<int:schedule_id>
 
-Template: `app/pages/index.html`\
+Template: `app/pages/schedule.html`\
 Methods: GET
 
 ### GET
@@ -50,7 +50,7 @@ Displays to the user every day there are timeslots. Each card links to their cor
 ## schedule_day(request, schedule_id, date)
 ### /schedule/<int:schedule_id>/<datetime:date>
 
-Template: `app/pages/index.html`\
+Template: `app/pages/schedule_day.html`\
 Methods: GET
 
 ### GET
