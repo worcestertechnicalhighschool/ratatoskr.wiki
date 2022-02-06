@@ -22,7 +22,7 @@ Here are all the frameworks, libraries, and other things we use in this project.
   - Similar syntax for CSS
 
 - Petite Vue
-  - Distribution of Vue made for progressive enhancement of pages, particularly for server-side rendered websites.
+  - Distribution of [Vue.js](https://vuejs.org/) made for progressive enhancement of pages, particularly for server-side rendered websites.
   - Makes implementing client side UI logic easy, so we can write less JavaScript.
   - Easy to learn.
 
