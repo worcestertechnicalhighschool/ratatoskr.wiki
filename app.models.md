@@ -1,8 +1,8 @@
 # app.models
 
-# class Reservation(django.db.models.Model)
+## class Reservation(django.db.models.Model)
 
-## Properties
+### Properties
 
 - id: models.AutoField(primary_key=True)
 - name: models.CharField(max_length=747)
@@ -10,11 +10,11 @@
 - email: models.EmailField()
 - comment: models.CharField(max_length=256)
 
-# class app.modles.Schedule(django.db.models.Model)
+## class app.modles.Schedule(django.db.models.Model)
 
 Schedule model
 
-## Properties
+### Properties
 
 - id: models.AutoField(primary_key=True)
 - owner: models.ForeignKey(to=User, on_delete=models.CASCADE)
@@ -23,9 +23,9 @@ Schedule model
 - auto_lock_after: models.DateTimeField()
 
 
-# class app.models.TimeSlot(django.db.models.Model)
+## class app.models.TimeSlot(django.db.models.Model)
 
-## Properties
+### Properties
 
 - id: models.AutoField(primary_key=True)
 - schedule: models.ForeignKey(to=Schedule, on_delete=models.CASCADE)
