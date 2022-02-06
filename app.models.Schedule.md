@@ -1,4 +1,4 @@
-# class ratatoskr.app.modles.Schedule(django.db.models.Model)
+# class app.modles.Schedule(django.db.models.Model)
 
 Schedule model
 
