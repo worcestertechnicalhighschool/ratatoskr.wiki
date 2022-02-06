@@ -1,6 +1,6 @@
-# Layout app/layouts/schedule_base.html
+# Layout app/layouts/schedule_listing.html
 
-Extends `app/layouts/base.html`
+Extends `app/layouts/schedule_base.html`
 
 Base template for schedule listing pages. Handles logic for schedule management. All the blocks are children of a form that is responsible for sending data to timeslot management views.
 
