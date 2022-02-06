@@ -32,7 +32,6 @@ Expects the following data:
 should_lock_automatically: bool
 auto_lock_after: ISO Timestamp (optional)
 name: string
-}
 ```
 
 Creates a new schedule using the data given then redirects the user to the newly created schedule.
