@@ -25,6 +25,10 @@
 
 # Setting up a Dev Environment
 
+## Step 0: Fork the repo (optional)
+
+If you plan on contributing to this project, you should probably make a form of it (fork button on top right hand corner).
+
 ## Step 1: Clone the repo
 
 - Open up a terminal then navigate to your preferred directory
