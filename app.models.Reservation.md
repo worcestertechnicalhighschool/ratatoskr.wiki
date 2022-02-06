@@ -1,4 +1,4 @@
-# class ratatoskr.app.models.Reservation(django.db.models.Model)
+# class app.models.Reservation(django.db.models.Model)
 
 ## Properties
 
