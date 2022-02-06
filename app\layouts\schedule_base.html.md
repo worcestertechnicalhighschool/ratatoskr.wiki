@@ -8,13 +8,11 @@ Base template for schedule pages. Handles logic for schedule management. All the
 
 Head of the schedule card.
 
+## block schedule_card
+
+Block that wraps around schedule_body so that it can be overwritten.
+
 ## block schedule_body
 
 Body of the schedule card. 
-
-Provides a v-scope:
-
-```javascript
-{ counter: 0 }
-```
 
