@@ -1,4 +1,4 @@
-# ratatoskr.app.templatetags.components
+# app.templatetags.components
 
 Template tags for various components for our website
 
