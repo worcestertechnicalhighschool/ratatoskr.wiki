@@ -2,7 +2,7 @@
 
 Extends app/layouts/base.html
 
-Base template for schedule pages. Handles logic for schedule management. All the blocks are children of a form that is responsible for sending data to timeslot management views.
+Base template for schedule pages.
 
 ## block schedule_head
 
