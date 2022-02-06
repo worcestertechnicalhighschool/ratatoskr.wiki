@@ -4,7 +4,7 @@ Here are all the frameworks, libraries, and other things we use in this project.
 
 ## Server-side
 
-- (Django)[https://www.djangoproject.com/]
+- [Django](https://www.djangoproject.com/)
   - The framework we use for our entire app
   - Uses Python, so future students can easily maintain this app
 
