@@ -1,4 +1,4 @@
-# class ratatoskr.app.models.TimeSlot(django.db.models.Model)
+# class app.models.TimeSlot(django.db.models.Model)
 
 ## Properties
 
