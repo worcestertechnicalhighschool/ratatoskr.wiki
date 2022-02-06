@@ -57,7 +57,6 @@ Methods: GET
 
 Displays every timeslot for the given day. Each timeslot card links to their corresponding reservation form.
 
-
 ## schedule_edit(request, schedule_id)
 ### schedule/<int:schedule_id>/edit
 
@@ -79,5 +78,54 @@ next: url path string
 ```
 
 Performs the given action on each of the timeslots given, then redirects the user to the path specified by `next`.
+
+## create_timeslots(request, schedule_id)
+### schedule/<int:schedule_id>/create-timeslots
+
+Template: `app/pages/create_timeslots.html`
+Methods: GET, POST
+Form Model: `app.forms.TimeslotGenerationForm`
+
+### GET
+
+The form for generating a range of timeslots. 
+
+### POST
+
+If the form is invalid, render the template with the bad data.
+Else, generates the range of timeslots given the form data then redirects the user back to the schedule page.
+
+## reserve_timeslot(request, schedule_id, date, timeslot_id)
+### schedule/<int:schedule_id>/<datetime:date>/reserve/<int:timeslot_id>
+
+Template: `app/pages/reserve_timeslot.html`
+Methods: GET, POST
+Form Model: `app.forms.ReservationForm`
+
+### GET
+
+The reservation form. 
+
+### POST
+
+Creates a timeslot reservation object for the timeslot and then redirects the user to the reserve-confirmed page.
+
+## reserve_confirmed(request)
+### schedule/reserve-confirmed
+
+Template: `app/pages/reserve_confirmed.html`
+Methods: GET
+
+### GET
+
+The reservation confirmed page. Also features our mascot "rat a toster ski" (working title) 
+
+
+
+
+
+
+
+
 
 
