@@ -27,7 +27,7 @@
 
 ## Step 0: Fork the repo (optional)
 
-If you plan on contributing to this project, you should probably make a form of it (fork button on top right hand corner).
+If you plan on contributing to this project, you should probably make a form of it (fork button on top right hand corner). If you just want to run the server, you can just continue on.
 
 ## Step 1: Clone the repo
 
