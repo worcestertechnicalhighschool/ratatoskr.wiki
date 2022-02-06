@@ -1,5 +1,5 @@
 
-# ratatoskr.app.converters
+# app.converters
 
 Module containing all URL converters.
 
