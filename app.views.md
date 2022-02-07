@@ -37,7 +37,7 @@ name: string
 Creates a new schedule using the data given then redirects the user to the newly created schedule.
 
 ## schedule(request, schedule_id)
-### /schedule/<int:schedule_id>
+### /schedule/\<int:schedule_id\>
 
 Template: `app/pages/schedule.html`\
 Methods: GET
@@ -57,7 +57,7 @@ Methods: GET
 Displays every timeslot for the given day. Each timeslot card links to their corresponding reservation form.
 
 ## schedule_edit(request, schedule_id)
-### schedule/<int:schedule_id>/edit
+### schedule/\<int:schedule_id\>/edit
 
 Template: N/A\
 Methods: POST
@@ -79,7 +79,7 @@ next: url path string
 Performs the given action on each of the timeslots given, then redirects the user to the path specified by `next`.
 
 ## create_timeslots(request, schedule_id)
-### schedule/<int:schedule_id>/create-timeslots
+### schedule/\<int:schedule_id\>/create-timeslots
 
 Template: `app/pages/create_timeslots.html`
 Methods: GET, POST
@@ -95,7 +95,7 @@ If the form is invalid, render the template with the bad data.
 Else, generates the range of timeslots given the form data then redirects the user back to the schedule page.
 
 ## reserve_timeslot(request, schedule_id, date, timeslot_id)
-### schedule/<int:schedule_id>/<datetime:date>/reserve/<int:timeslot_id>
+### schedule/\<int:schedule_id\>/\<datetime:date\>/reserve/\<int:timeslot_id\>
 
 Template: `app/pages/reserve_timeslot.html`
 Methods: GET, POST
