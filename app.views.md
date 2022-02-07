@@ -81,8 +81,8 @@ Performs the given action on each of the timeslots given, then redirects the use
 ## create_timeslots(request, schedule_id)
 ### schedule/\<int:schedule_id\>/create-timeslots
 
-Template: `app/pages/create_timeslots.html`
-Methods: GET, POST
+Template: `app/pages/create_timeslots.html`\
+Methods: GET, POST\
 Form Model: `app.forms.TimeslotGenerationForm`
 
 ### GET
@@ -97,8 +97,8 @@ Else, generates the range of timeslots given the form data then redirects the us
 ## reserve_timeslot(request, schedule_id, date, timeslot_id)
 ### schedule/\<int:schedule_id\>/\<datetime:date\>/reserve/\<int:timeslot_id\>
 
-Template: `app/pages/reserve_timeslot.html`
-Methods: GET, POST
+Template: `app/pages/reserve_timeslot.html`\
+Methods: GET, POST\
 Form Model: `app.forms.ReservationForm`
 
 ### GET
@@ -112,7 +112,7 @@ Creates a timeslot reservation object for the timeslot and then redirects the us
 ## reserve_confirmed(request)
 ### schedule/reserve-confirmed
 
-Template: `app/pages/reserve_confirmed.html`
+Template: `app/pages/reserve_confirmed.html`\
 Methods: GET
 
 ### GET
