@@ -26,4 +26,6 @@ Here are all the frameworks, libraries, and other things we use in this project.
   - Can easily be imported with just a script tag
   - Makes implementing client side UI logic easy, so we can write less JavaScript.
 
+- [Font Awesome](https://fontawesome.com)
+  - Free to use icons we can use
 
