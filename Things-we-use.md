@@ -15,11 +15,14 @@ Here are all the frameworks, libraries, and other things we use in this project.
 
 - [Bootstrap](https://getbootstrap.com/)
   - Easy to use pre-made styles.
+  - When making new components, use Bootstrap's styles. Bootstrap has a ton of pre-made components, and you are just wasting your time writing your own CSS.
+  - Only create entirely new classes as a last resort. This should only be in the case where you add on to a style or need an entirely new component not provided by Bootstrap.
 
 - [Sass](https://sass-lang.com/)
   - An extensible CSS preprocessor
   - Bootstrap uses it, so we can easily modify it's styles and color scheme.
-  - All CSS is valid SCSS, so you don't even need to know how to use SCSS in order to write it.
+  - All CSS is valid SCSS, so you don't even need to know how to use Sass in order to write it.
+  - btw we gitignore all `*.css` files, so you have to write your styles in `.scss`
 
 - [Petite Vue](https://github.com/vuejs/petite-vue)
   - Distribution of [Vue.js](https://vuejs.org/) made for progressive enhancement of pages, particularly for server-side rendered websites.
