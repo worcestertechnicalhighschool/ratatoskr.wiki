@@ -29,6 +29,7 @@ Here are all the frameworks, libraries, and other things we use in this project.
   - Distribution of [Vue.js](https://vuejs.org/) made for progressive enhancement of pages, particularly for server-side rendered websites.
   - Can easily be imported with just a script tag
   - Makes implementing client side UI logic easy, so we can write less JavaScript.
+  - For the love of *GOD* do *NOT* comment out the script tag that initalizes this library!
 
 - [Font Awesome](https://fontawesome.com)
   - Free to use icons we can use
