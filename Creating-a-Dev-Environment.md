@@ -17,6 +17,9 @@
 ## Things to do before setting up
 
 - Make sure you are logged in to GitHub via GitHub CLI. To do this, run `gh auth login` in a terminal and follow the steps. If you are not logged in, you won't be able to push to your GitHub repos.
+- You should make sure your IDE/Code Editor supports:
+  - Python syntax highlighting and linting
+  - Django template syntax highlighting and linting
 
 ## Tips
 
