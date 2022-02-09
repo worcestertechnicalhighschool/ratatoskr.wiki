@@ -8,7 +8,7 @@ Title of the page. Will be prefixed with `Ratatoskr - `.
 
 ## block head
 
-Additional HTML for the head of the document. Add page-specific script imports and stylesheet links here
+Additional HTML for the head of the document. Add page-specific script imports and stylesheet links here.
 
 ## block body
 
