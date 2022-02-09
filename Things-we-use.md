@@ -17,6 +17,7 @@ Here are all the frameworks, libraries, and other things we use in this project.
   - Easy to use pre-made styles.
   - When making new components, use Bootstrap's styles. Bootstrap has a ton of pre-made components, and you are just wasting your time writing your own CSS.
   - Only create entirely new classes as a last resort. This should only be in the case where you add on to a style or need an entirely new component not provided by Bootstrap.
+  - We can easily override Bootstrap's styles. Just wait until the website is fully functional then we can make our own styles
 
 - [Sass](https://sass-lang.com/)
   - An extensible CSS preprocessor
