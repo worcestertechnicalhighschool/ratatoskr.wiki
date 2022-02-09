@@ -19,7 +19,7 @@ Here are all the frameworks, libraries, and other things we use in this project.
 - [Sass](https://sass-lang.com/)
   - An extensible CSS preprocessor
   - Bootstrap uses it, so we can easily modify it's styles and color scheme.
-  - Similar syntax for CSS
+  - All CSS is valid SCSS, so you don't even need to know how to use SCSS in order to write it.
 
 - [Petite Vue](https://github.com/vuejs/petite-vue)
   - Distribution of [Vue.js](https://vuejs.org/) made for progressive enhancement of pages, particularly for server-side rendered websites.
