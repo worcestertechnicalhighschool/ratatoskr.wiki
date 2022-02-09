@@ -4,10 +4,6 @@ Extends `app/layouts/schedule_base.html`
 
 Base template for schedule listing pages. Handles logic for schedule management. All the blocks are children of a form that is responsible for sending data to timeslot management views.
 
-## block schedule_head
-
-Head of the schedule card.
-
 ## block schedule_body
 
 Body of the schedule. Provides the following v-scope:
