@@ -1,6 +1,6 @@
 # Prerequisites
 
-## Code Editors
+## Code Editors (pick one)
 
 - [Visual Studio Code](https://aka.ms/vscode) (recommended code editor)
 - [InteliJ IDEA](https://www.jetbrains.com/idea/) (project supports this editor, but you have to pay for Django template linting)
