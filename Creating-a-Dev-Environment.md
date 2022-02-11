@@ -4,6 +4,7 @@
 
 - [Visual Studio Code](https://aka.ms/vscode) (recommended code editor)
 - [InteliJ IDEA](https://www.jetbrains.com/idea/) (project supports this editor, but you have to pay for Django template linting)
+- [vim](https://www.vim.org/download.php) (you are actually insane if you pick this one)
 
 ## Tools
 
