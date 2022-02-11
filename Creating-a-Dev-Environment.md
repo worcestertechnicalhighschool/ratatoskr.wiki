@@ -1,8 +1,12 @@
 # Prerequisites
 
+## Code Editors
+
+- [Visual Studio Code](https://aka.ms/vscode) (recommended code editor)
+- [InteliJ IDEA](https://www.jetbrains.com/idea/) (project supports this editor, but you have to pay for Django template linting)
+
 ## Tools
 
-- [Visual Studio Code](https://aka.ms/vscode) (recommended code editor, but if you are truly insane you can use [vim](https://github.com/vim/vim) lmao)
 - [Python](https://www.python.org) (we do a little python)
 - [pipenv](https://pypi.org/project/pipenv/) (virtual environments)
 - [git](https://git-scm.com/) (version control)
