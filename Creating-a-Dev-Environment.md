@@ -13,7 +13,7 @@
 - [git](https://git-scm.com/) (version control)
 - [GitHub CLI](https://cli.github.com/) (github authorization)
 
-## VSCode Extensions
+## VSCode Extensions (if you're using it)
 
 - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) (because python)
 - [Django](https://marketplace.visualstudio.com/items?itemName=batisteo.vscode-django) (django template syntax highlighting)
