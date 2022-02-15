@@ -25,4 +25,4 @@ if x < 0:
 
 ## Handling User Data
 
-User data sent to the server has to be validated by a (Form)[https://docs.djangoproject.com/en/4.0/ref/forms/] model.
+User data sent to the server has to be validated by a [Form](https://docs.djangoproject.com/en/4.0/ref/forms/) model.
