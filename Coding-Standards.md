@@ -10,9 +10,13 @@ kinda rough, should make more effort in writing this.
 - Try to document features if you can.
 - When writing comments, don't state the obvious. Try to explain why your code is there.
 ```python
-# Don't
-
+# Don't ❌
 # If x is less than 0
+if x < 0:
+    ...
+
+# Do ✔
+# Only accept negative numbers. We don't want positive numbers here
 if x < 0:
     ...
 ```
