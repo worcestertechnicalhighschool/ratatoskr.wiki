@@ -1,12 +1,12 @@
 # Coding Standards
 
 kinda rough, should make more effort in writing this.
+todo: discuss with damian
 
 ## General Guidelines
 
 - Keep things flat. Try to not deeply nest if statements. If you end up with deeply nest if statements, see if you can refactor to 
 - Use filter, map, and reduce when manipulating collection data. Filter and map can be done through a [list comprehension](https://www.w3schools.com/python/python_lists_comprehension.asp). Reduce can be done through a function in the [functools](https://docs.python.org/3/library/functools.html#functools.reduce) library. If you are unfamiliar with these concepts, try to learn them.
-- Use 
 - Try to document features if you can.
 - When writing comments, don't state the obvious. Try to explain why your code is there.
 ```python
