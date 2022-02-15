@@ -3,6 +3,11 @@
 kinda rough, should make more effort in writing this.
 todo: discuss with damian
 
+## Obvious Stuff
+
+- 4 space tabs
+- Try to follow the style of the standard library of the language you are using (i.e. sname_case naming for Python, camelCase naming for JavaScript)
+
 ## General Guidelines
 
 - Keep things flat. Try to not deeply nest if statements. If you end up with deeply nest if statements, see if you can refactor to 
@@ -20,7 +25,7 @@ if x < 0:
 if x < 0:
     ...
 ```
-
+- When styling a component, see if there is a Bootstrap class you can override or mixin.
 
 
 ## Handling User Data
