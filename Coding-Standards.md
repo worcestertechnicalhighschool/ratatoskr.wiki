@@ -11,7 +11,7 @@ todo: discuss with damian
 ## General Guidelines
 
 - Keep things flat. Try to not deeply nest if statements.
- - A protip for avoiding deeply nested if statements is to put immediate return conditions first
+  - A protip for avoiding deeply nested if statements is to put immediate return conditions first
 - Use filter, map, and reduce when manipulating collection data. Filter and map can be done through a [list comprehension](https://www.w3schools.com/python/python_lists_comprehension.asp). Reduce can be done through a function in the [functools](https://docs.python.org/3/library/functools.html#functools.reduce) library. If you are unfamiliar with these concepts, try to learn them.
 - Try to document features if you can.
 - When writing comments, don't state the obvious. Try to explain why your code is there.
