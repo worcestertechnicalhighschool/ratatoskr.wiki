@@ -1,0 +1,45 @@
+# app.calendarutil
+
+## Constants
+
+- CALENDAR_ID_SUFFIX = "ratatoskr.techhigh.us"
+  - Suffix for the calendar's id
+- CALENDAR_TIMESLOT_EVENT_ID = "%(timeslot_id)s@%(schedule_id)s\#" + CALENDAR_ID_SUFFIX
+  - Template string for calendar events for timeslots
+
+## Functions
+
+### hashify(string: str) -> str
+
+Returns the SHA1 hash of a string in hex form
+
+### build_timeslot_event_id(timeslot: TimeSlot) -> str:
+
+Creates an ID to be used for a calendar event for a `TimeSlot`
+
+### build_calendar_client(user: User) -> googleapiclinet.discovery.Resource:
+
+Builds a Google API resource for interacting with the given `User`'s calendar
+
+### create_calendar_for_schedule(schedule: Schedule) -> tuple[dict, str]:
+
+Creates a secondary calendar for the owner of the schedule. Also creates a Google Meet that every event in the Calendar will use. This is done by creating a temporary event that asks for a hangoutsMeet to be created and retrieving the conferenceData from the returned resource. The event is then deleted. 
+
+Returns a tuple containing:
+
+- The conferenceData
+- The calendar's ID
+
+### update_timeslot_event(timeslot: TimeSlot, reservation: Reservation) -> None
+
+Updates the given timeslot's event with the new reservations. If the event doesn't exist, the event will be created. A `Reservation` is needed because usually, at the time of this function call, the `Reservation` is not yet committed to the database, and thus will not be fetched when accessing `timeslot.reservation_set`.
+
+### delete_timeslot_event(timeslot: TimeSlot) -> None:
+
+Deletes the event for the given timeslot.
+
+
+
+
+
+
