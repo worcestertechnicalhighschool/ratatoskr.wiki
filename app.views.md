@@ -47,7 +47,7 @@ Methods: GET
 Displays to the user every day there are timeslots. Each card links to their corresponding schedule-day page. Has a form used by the owner for locking/deleting/editing their timeslots.
 
 ## schedule_day(request, schedule_id, date)
-### /schedule/<int:schedule_id>/<datetime:date>
+### /schedule/\<int:schedule_id\>/\<datetime:date\>
 
 Template: `app/pages/schedule_day.html`\
 Methods: GET
