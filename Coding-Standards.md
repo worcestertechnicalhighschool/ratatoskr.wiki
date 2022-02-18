@@ -6,7 +6,7 @@ todo: discuss with damian
 ## Obvious Stuff
 
 - 4 space tabs
-- Otherwise, try to follow the style of the standard library of the language you are using (i.e. sname_case naming for Python, camelCase naming for JavaScript)
+- Otherwise, try to follow the style of the standard library of the language you are using (i.e. snake_case naming for Python, camelCase naming for JavaScript)
 
 ## General Guidelines
 
