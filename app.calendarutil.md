@@ -32,7 +32,7 @@ Returns a tuple containing:
 
 ### update_timeslot_event(timeslot: TimeSlot, reservation: Reservation | None) -> None
 
-Updates the given timeslot's event with the new reservations. If the event doesn't exist, the event will be created. Has the optional parameter `reservation` for the case where the reservation is not committed to the database yet.
+Updates the given timeslot's event with the new reservations. If the event doesn't exist, the event will be created. Has the optional parameter `reservation` for the case where the `Reservation` is not committed to the database yet.
 
 ### delete_timeslot_event(timeslot: TimeSlot) -> None:
 
