@@ -30,9 +30,9 @@ Returns a tuple containing:
 - The conferenceData
 - The calendar's ID
 
-### update_timeslot_event(timeslot: TimeSlot, reservation: Reservation) -> None
+### update_timeslot_event(timeslot: TimeSlot, reservation: Reservation | None) -> None
 
-Updates the given timeslot's event with the new reservations. If the event doesn't exist, the event will be created. A `Reservation` is needed because usually, at the time of this function call, the `Reservation` is not yet committed to the database, and thus will not be fetched when accessing `timeslot.reservation_set`.
+Updates the given timeslot's event with the new reservations. If the event doesn't exist, the event will be created. Has the optional parameter `reservation` for the case where the reservation is not committed to the database yet.
 
 ### delete_timeslot_event(timeslot: TimeSlot) -> None:
 
