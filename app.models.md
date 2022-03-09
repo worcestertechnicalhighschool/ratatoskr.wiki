@@ -11,7 +11,8 @@ All the models for our app. [Diagram](https://drive.google.com/file/d/1qi_vTKZiC
 - name: models.CharField(max_length=64)
 - is_locked: models.BooleanField()
 - auto_lock_after: models.DateTimeField()
-
+- calendar_id = models.CharField(max_length=1024)
+- calendar_meet_data = models.JSONField()
 ### methods
 
 ### save(self, force_insert=False, force_update=False, using=None, update_fields=None)
