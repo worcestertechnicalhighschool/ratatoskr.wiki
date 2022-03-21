@@ -56,6 +56,14 @@ Methods: GET
 
 Displays every timeslot for the given day. Each timeslot card links to their corresponding reservation form.
 
+## schedule_edit(request, user_id)
+### schedules/\<int:user_id\>/
+
+Template: app/pages/schedules.html
+Methods: GET
+
+Displays all the schedules associated with the user
+
 ## schedule_edit(request, schedule_id)
 ### schedule/\<int:schedule_id\>/edit
 
@@ -119,12 +127,24 @@ Methods: GET
 
 The reservation confirmed page. Also features our mascot "rat a toster ski" (working title) 
 
+## view_reservations(request, schedule, date, timeslot)
+### schedule/\<schedule:schedule\>/\<datetime:date\>/view/\<timeslot:timeslot\>
 
+Template: app/pages/reservations_view.html
+Methods: GET, POST
 
+### GET
 
+View and manage the reservations for the given timeslot. 
 
+### POST
 
+Expects the following data:
 
+```
+id: Reservation ID
+```
 
+Deletes the reservation associated with the given ID
 
 
