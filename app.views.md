@@ -177,6 +177,18 @@ Methods: GET
 
 Tries to confirm the reservation. If the resevervation limit has been hit, the view directs the user to the `reserve_failed` template, else it set's the reservation's confirmed property to true and sends the user to the `reserve_confirmed` template.
 
+## cancel_reservation(request, reservation)
+### reservation/\<reservation:reservation\>/cancel
 
+Templates: app/pages/reserve_cancelled.html
+Methods: GET, POST
+
+### GET
+
+An "are you sure" page that when "yes" is clicked, will delete the reservation.
+
+### POST
+
+Deletes the reservation and redirects user to `/`.
 
 
