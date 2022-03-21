@@ -13,11 +13,6 @@ All the models for our app. [Diagram](https://drive.google.com/file/d/1qi_vTKZiC
 - auto_lock_after: models.DateTimeField()
 - calendar_id = models.CharField(max_length=1024)
 - calendar_meet_data = models.JSONField()
-### methods
-
-### save(self, force_insert=False, force_update=False, using=None, update_fields=None)
-
-An override to hook onto saving a schedule. Calls the appropriate function to create a calendar for the schedule.
 
 ## class TimeSlot(django.db.models.Model)
 
@@ -31,10 +26,6 @@ An override to hook onto saving a schedule. Calls the appropriate function to cr
 - is_locked: models.BooleanField()
 - reservation_limit: models.IntegerField()
 
-### save(self, force_insert=False, force_update=False, using=None, update_fields=None)
-
-An override to hook onto saving a timeslot. Calls the appropriate function to create/update an event for the schedule's calendar.
-
 ## class Reservation(django.db.models.Model)
 
 ### Properties
@@ -45,11 +36,25 @@ An override to hook onto saving a timeslot. Calls the appropriate function to cr
 - email: models.EmailField()
 - comment: models.CharField(max_length=256)
 
+## on_schedule_create(sender, instance, \*\*kwargs)
+
+Hooks onto Schedule's pre_save signal. Adds relevant Google Calendar data to the model instance before comiting it to the database.
+
+## on_schedule_delete(sender, instance, \*\*kwargs)
+
+Hooks onto Schedule's post_delete signal. Deletes the Google Calendar for the schedule.
+
+## on_reservation_create(sender, instance, \*\*kwargs)
+
+Hooks onto the Reservation's post_save signal to update the Calendar event associated with the reservation's timeslot.
+
+## on_reservation_delete(sender, instance, \*\*kwargs)
+
+Hooks onto the Reservation's post_delete signal to update the Calendar event associated with the reservation's timeslot.
+
 ## on_timeslot_delete(sender, instance, \*\*kwargs)
 
-Decorators:
- - @receiver(models.signals.post_delete, sender=TimeSlot)
-
 Hooks onto each timeslot's delete signal after they are deleted. Deletes all events related to the timeslot.
+
 
 
