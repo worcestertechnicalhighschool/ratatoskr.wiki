@@ -147,4 +147,36 @@ id: Reservation ID
 
 Deletes the reservation associated with the given ID
 
+## view_schedule_reservations(request, schedule)
+### schedule/\<schedule:schedule\>/reservations
+
+Template: app/pages/reservations_view_schedule.html
+Methods: GET, POST
+
+### GET
+
+Display all the reservations associated with the schedule, grouped by day.
+
+### POST
+
+Expects the following data:
+
+```
+id: Reservation ID
+```
+
+Deletes the reservation associates with the ID.
+
+## confirm_reservation(request, reservation)
+### reservation/\<reservation:reservation\>/confirm
+
+Templates: app/pages/reserve_confirmed.html, app/pages/reserve_failed.html
+Methods: GET
+
+### GET
+
+Tries to confirm the reservation. If the resevervation limit has been hit, the view directs the user to the `reserve_failed` template, else it set's the reservation's confirmed property to true and sends the user to the `reserve_confirmed` template.
+
+
+
 
