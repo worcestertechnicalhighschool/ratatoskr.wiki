@@ -30,14 +30,21 @@ Returns a tuple containing:
 - The conferenceData
 - The calendar's ID
 
+### delete_calendar_for_schedule(schedule) -> None:
+
+Deletes the Calendar associated with the Schedule. This is done asynchronously.
+
 ### update_timeslot_event(timeslot: TimeSlot, reservation: Reservation | None) -> None
 
 Updates the given timeslot's event with the new reservations. If the event doesn't exist, the event will be created. Has the optional parameter `reservation` for the case where the `Reservation` is not committed to the database yet.
+
+This is done asynchronously.
 
 ### delete_timeslot_event(timeslot: TimeSlot) -> None:
 
 Deletes the event for the given timeslot.
 
+This is done asynchronously.
 
 
 
