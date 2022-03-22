@@ -1,6 +1,6 @@
 # ratatoskr.googleapiqueue
 
-Global singleton for queueing Google API requests at Google's preferred API request rate. Starts a daemon thread responsible for executing a Google API request at 10 requests/second.
+Global singleton for queueing Google API requests at Google's preferred API request rate. Starts a daemon thread responsible for executing a Google API request at 10 requests/second. To be used for fire and forget requests.
 
 ## __spawn_daemon(lamb)
 
