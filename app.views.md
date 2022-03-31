@@ -73,7 +73,6 @@ Template: N/A\
 Methods: POST
 
 Raises `PermissionDenied` if the user is not the owner of the schedule.
-Raises `UnsupportedOperation` if the request method is not POST.
 
 ### POST
 
