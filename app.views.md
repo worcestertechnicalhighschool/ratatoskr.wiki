@@ -59,8 +59,10 @@ Displays every timeslot for the given day. Each timeslot card links to their cor
 ## schedule_edit(request, user_id)
 ### schedules/\<int:user_id\>/
 
-Template: app/pages/schedules.html
+Template: app/pages/schedules.html\
 Methods: GET
+
+### GET
 
 Displays all the schedules associated with the user
 
