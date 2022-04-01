@@ -50,6 +50,12 @@ Displays to the user every day there are timeslots. Each card links to their cor
 
 Updates the schedule with the given information.
 
+```
+timeslot_id: int list
+timeslot_date: ISO 8601 date list
+action: "lock" | "unlock" | "delete"
+next: url path string
+```
 
 ## edit_schedule(request, schedule_id)
 ### /schedule/\<int:schedule_id\>/edit
@@ -145,38 +151,12 @@ Displays every timeslot for the given day. Each timeslot card links to their cor
 
 Updates the timeslots selected.
 
-
-
-## schedule_edit(request, user_id)
-### schedules/\<int:user_id\>/
-
-Template: app/pages/schedules.html\
-Methods: GET
-
-### GET
-
-Displays all the schedules associated with the user
-
-## schedule_edit(request, schedule_id)
-### schedule/\<int:schedule_id\>/edit
-
-Template: N/A\
-Methods: POST
-
-Raises `PermissionDenied` if the user is not the owner of the schedule.
-
-### POST
-
-Expects the following data:
-
 ```
 timeslot_id: int list
 timeslot_date: ISO 8601 date list
 action: "lock" | "unlock" | "delete"
 next: url path string
 ```
-
-Performs the given action on each of the timeslots given, then redirects the user to the path specified by `next`.
 
 ## reserve_timeslot(request, schedule_id, date, timeslot_id)
 ### schedule/\<int:schedule_id\>/\<datetime:date\>/reserve/\<int:timeslot_id\>
@@ -193,16 +173,6 @@ The reservation form.
 
 Creates a timeslot reservation object for the timeslot and then redirects the user to the reserve-confirmed page.
 
-## reserve_confirmed(request)
-### schedule/reserve-confirmed
-
-Template: `app/pages/reserve_confirmed.html`\
-Methods: GET
-
-### GET
-
-The reservation confirmed page. Also features our mascot "rat a toster ski" (working title) 
-
 ## view_reservations(request, schedule, date, timeslot)
 ### schedule/\<schedule:schedule\>/\<datetime:date\>/view/\<timeslot:timeslot\>
 
@@ -218,30 +188,37 @@ View and manage the reservations for the given timeslot.
 Expects the following data:
 
 ```
+action: string
 id: Reservation ID
 ```
 
 Deletes the reservation associated with the given ID
 
-## view_schedule_reservations(request, schedule)
-### schedule/\<schedule:schedule\>/reservations
+## find_reservation(request)
+### reservation/find
 
-Template: app/pages/reservations_view_schedule.html
+Template: `app/pages/find_reservation.html`\
 Methods: GET, POST
 
 ### GET
 
-Display all the reservations associated with the schedule, grouped by day.
+Shows the form to find your reservation, using your name and email.
 
 ### POST
 
-Expects the following data:
+There are two types of POSTs for this view. The first type expects:
 
 ```
-id: Reservation ID
+name: string
+email: string
 ```
 
-Deletes the reservation associates with the ID.
+and the second expects:
+
+```
+action: string
+id: int
+```
 
 ## confirm_reservation(request, reservation)
 ### reservation/\<reservation:reservation\>/confirm
@@ -267,4 +244,22 @@ An "are you sure" page that when "yes" is clicked, will delete the reservation.
 
 Deletes the reservation and redirects user to `/`.
 
+## reserve_confirmed(request)
+### schedule/reserve-confirmed
 
+Template: `app/pages/reserve_confirmed.html`\
+Methods: GET
+
+### GET
+
+The reservation confirmed page. Also features our mascot "rat a toster ski" (working title) 
+
+## user_schedules(request, user_id)
+### schedules/\<int:user_id\>
+
+Template: `app/pages/schedules.html`
+Methods: GET
+
+### GET
+
+Shows all schedules associated with `user_id`.
