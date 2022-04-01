@@ -13,7 +13,7 @@ Methods: GET
 The index for the website. Displays every schedule.
 
 ## create_schedule(request)
-### /create-schedule
+### /schedule/create
 
 Template: `app/pages/create_schedule.html`\
 Methods: GET, POST
@@ -22,7 +22,7 @@ Raises `PermissionDenied` if not authenticated.
 
 ### GET
 
-The form for creating a timeslot.
+The form for creating a schedule.
 
 ### POST
 
@@ -40,21 +40,112 @@ Creates a new schedule using the data given then redirects the user to the newly
 ### /schedule/\<int:schedule_id\>
 
 Template: `app/pages/schedule.html`\
-Methods: GET
+Methods: GET, POST
 
 ### GET
 
 Displays to the user every day there are timeslots. Each card links to their corresponding schedule-day page. Has a form used by the owner for locking/deleting/editing their timeslots.
 
+### POST
+
+Updates the schedule with the given information.
+
+
+## edit_schedule(request, schedule_id)
+### /schedule/\<int:schedule_id\>/edit
+
+Template: `app/pages/schedule_edit.html`\
+Methods: GET, POST
+
+Raises `PermissionDenied` if not authenticated.
+
+### GET
+
+Displays the form to edit the schedule name and description.
+
+### POST
+
+Expects the following data:
+
+```
+name: string
+description: string
+```
+
+## copy_timeslots(request, schedule_id)
+### /schedule/\<int:schedule_id\>/copy
+
+Template: N/A
+Methods: POST
+Form Model: `app.forms.CopyTimeslotsForm`
+
+Raises `PermissionDenied` if the user is not the owner of the schedule. Also raises `UnsupportedOperation` if form data is not valid.
+
+### POST
+
+Expects the following data:
+
+```
+action: string
+timeslots: string (list of TimeSlot primary keys, separated by commas)
+to_date: string
+to_time: string
+```
+
+Form converts string timeslots variable to list of `TimeSlot` objects. `to_date` and `to_time` are also converted to `DateField` and `TimeField`.
+
+## view_schedule_reservations(request, schedule_id)
+### /schedule/\<int:schedule_id\>/reservations
+
+Template: `app/pages/reservations_view_schedule.html`
+Methods: GET, POST
+
+Raises `PermissionDenied` if the user is not the owner of the schedule.
+
+### GET
+
+Views the current reservations for the entire schedule.
+
+### POST
+
+Expects the following data:
+
+```
+action: string
+id: int
+```
+
+## create_timeslots(request, schedule_id)
+### schedule/\<int:schedule_id\>/create-timeslots
+
+Template: `app/pages/create_timeslots.html`\
+Methods: GET, POST\
+Form Model: `app.forms.TimeslotGenerationForm`
+
+### GET
+
+The form for generating a range of timeslots. 
+
+### POST
+
+If the form is invalid, render the template with the bad data.
+Else, generates the range of timeslots given the form data then redirects the user back to the schedule page.
+
 ## schedule_day(request, schedule_id, date)
 ### /schedule/\<int:schedule_id\>/\<datetime:date\>
 
 Template: `app/pages/schedule_day.html`\
-Methods: GET
+Methods: GET, POST
 
 ### GET
 
 Displays every timeslot for the given day. Each timeslot card links to their corresponding reservation form.
+
+### POST
+
+Updates the timeslots selected.
+
+
 
 ## schedule_edit(request, user_id)
 ### schedules/\<int:user_id\>/
@@ -86,22 +177,6 @@ next: url path string
 ```
 
 Performs the given action on each of the timeslots given, then redirects the user to the path specified by `next`.
-
-## create_timeslots(request, schedule_id)
-### schedule/\<int:schedule_id\>/create-timeslots
-
-Template: `app/pages/create_timeslots.html`\
-Methods: GET, POST\
-Form Model: `app.forms.TimeslotGenerationForm`
-
-### GET
-
-The form for generating a range of timeslots. 
-
-### POST
-
-If the form is invalid, render the template with the bad data.
-Else, generates the range of timeslots given the form data then redirects the user back to the schedule page.
 
 ## reserve_timeslot(request, schedule_id, date, timeslot_id)
 ### schedule/\<int:schedule_id\>/\<datetime:date\>/reserve/\<int:timeslot_id\>
