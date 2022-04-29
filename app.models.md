@@ -4,7 +4,13 @@ All the models for our app. [Diagram](https://drive.google.com/file/d/1qi_vTKZiC
 
 ## class Schedule(django.db.models.Model)
 
+### Inner Classes
 
+## class Visibility(models.TextChoices)
+
+- PUBLIC: 'A'
+- UNLISTED: 'U'
+- PRIVATE: 'P'
 
 ### Properties
 
