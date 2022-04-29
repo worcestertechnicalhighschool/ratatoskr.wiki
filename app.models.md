@@ -4,15 +4,25 @@ All the models for our app. [Diagram](https://drive.google.com/file/d/1qi_vTKZiC
 
 ## class Schedule(django.db.models.Model)
 
+
+
 ### Properties
 
 - id: models.AutoField(primary_key=True)
 - owner: models.ForeignKey(to=User, on_delete=models.CASCADE)
+- visibility: models.CharField(max_length=1, choices=Visibility.choices, default=Visibility.PUBLIC)
 - name: models.CharField(max_length=64)
 - is_locked: models.BooleanField()
 - auto_lock_after: models.DateTimeField()
 - calendar_id = models.CharField(max_length=1024)
 - calendar_meet_data = models.JSONField()
+
+### Methods
+
+### get_calendar_url(self) -> str
+
+Returns a link to the schedule in Google Calendar
+
 
 ## class TimeSlot(django.db.models.Model)
 
