@@ -21,6 +21,8 @@ Creates an ID to be used for a calendar event for a `TimeSlot`
 
 Builds a Google API resource for interacting with the given `User`'s calendar
 
+# All functions past this point are executed asynchronously
+
 ### create_calendar_for_schedule(schedule: Schedule) -> tuple[dict, str]:
 
 Creates a secondary calendar for the owner of the schedule. Also creates a Google Meet that every event in the Calendar will use. This is done by creating a temporary event that asks for a hangoutsMeet to be created and retrieving the conferenceData from the returned resource. The event is then deleted. 
@@ -38,13 +40,11 @@ Deletes the Calendar associated with the Schedule. This is done asynchronously.
 
 Updates the given timeslot's event with the new reservations. If the event doesn't exist, the event will be created. Has the optional parameter `reservation` for the case where the `Reservation` is not committed to the database yet.
 
-This is done asynchronously.
 
 ### delete_timeslot_event(timeslot: TimeSlot) -> None:
 
 Deletes the event for the given timeslot.
 
-This is done asynchronously.
 
 
 
