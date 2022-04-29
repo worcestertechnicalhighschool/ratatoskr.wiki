@@ -32,7 +32,7 @@ Returns a tuple containing:
 - The conferenceData
 - The calendar's ID
 
-### delete_calendar_for_schedule(schedule) -> None:
+### delete_calendar_for_schedule(schedule: Schedule) -> None:
 
 Deletes the Calendar associated with the Schedule. This is done asynchronously.
 
@@ -40,12 +40,21 @@ Deletes the Calendar associated with the Schedule. This is done asynchronously.
 
 Updates the given timeslot's event with the new reservations. If the event doesn't exist, the event will be created. Has the optional parameter `reservation` for the case where the `Reservation` is not committed to the database yet.
 
-
-### delete_timeslot_event(timeslot: TimeSlot) -> None:
+### delete_timeslot_event(timeslot: TimeSlot) -> None
 
 Deletes the event for the given timeslot.
 
+## change_visibility(schedule: Schedule) -> None
 
+Update Google Calendar visibility with schedule visibility.
+
+## add_subscriber(schedule: Schedule, user: User) -> None
+
+Shares the provided schedule with the subscriber.
+
+## remove_subscriber(schedule: Schedule, user: User) -> None
+
+Removes the user from the provided schedule.
 
 
 
