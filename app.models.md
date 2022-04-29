@@ -36,6 +36,16 @@ All the models for our app. [Diagram](https://drive.google.com/file/d/1qi_vTKZiC
 - email: models.EmailField()
 - comment: models.CharField(max_length=256)
 
+## class ScheduleSubscription(django.db.models.Model)
+
+### Properties
+
+- id: models.AutoField(primary_key=True)
+- schedule: models.ForeignKey(to=Schedule, on_delete=models.CASCADE)
+- user: models.ForeignKey(to=User, on_delete=models.CASCADE)
+- add_as_guest: models.BooleanField(default=False)
+
+
 ## on_schedule_create(sender, instance, \*\*kwargs)
 
 Hooks onto Schedule's pre_save signal. Adds relevant Google Calendar data to the model instance before comiting it to the database.
