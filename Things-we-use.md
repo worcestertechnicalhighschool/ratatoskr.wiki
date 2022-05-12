@@ -33,3 +33,5 @@ Here are all the frameworks, libraries, and other things we use in this project.
 - [Font Awesome](https://fontawesome.com)
   - Free to use icons we can use
 
+- [TinyMCE](https://tiny.cloud)
+  - Embeddable rich text editor
