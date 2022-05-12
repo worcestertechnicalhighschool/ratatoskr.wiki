@@ -11,6 +11,10 @@ Here are all the frameworks, libraries, and other things we use in this project.
 - [django-allauth](https://github.com/pennersr/django-allauth)
   - OAuth swiss army knife. Allows us to integrate with Google
 
+- [Google API](https://github.com/pennersr/django-allauth)
+  - Integration with google (duh)
+  - Calendar docs: [[https://developers.google.com/resources/api-libraries/documentation/calendar/v3/python/latest/index.html]]
+
 ## Client-side
 
 - [Bootstrap](https://getbootstrap.com/)
