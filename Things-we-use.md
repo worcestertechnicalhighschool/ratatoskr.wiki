@@ -8,8 +8,8 @@ Here are all the frameworks, libraries, and other things we use in this project.
   - The framework we use for our entire app
   - Uses Python, so future students can easily maintain this app
 
-- [Celery](https://docs.celeryproject.org/en/latest/django/first-steps-with-django.html)
-  - Library for scheduling tasks. We can use this for scheduling emails
+- [django-allauth](https://github.com/pennersr/django-allauth)
+  - OAuth swiss army knife. Allows us to integrate with Google
 
 ## Client-side
 
