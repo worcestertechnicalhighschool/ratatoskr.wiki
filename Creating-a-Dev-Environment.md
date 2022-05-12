@@ -1,5 +1,7 @@
 # Prerequisites
 
+tip: each of these links are a direct link to the download page of the tool
+
 ## Code Editors (pick one)
 
 - [Visual Studio Code](https://aka.ms/vscode) (recommended code editor)
