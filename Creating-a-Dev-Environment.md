@@ -5,8 +5,9 @@ tip: each of these links are a direct link to the download page of the tool
 ## Code Editors (pick one)
 
 - [Visual Studio Code](https://aka.ms/vscode) (recommended code editor)
-- [InteliJ IDEA](https://www.jetbrains.com/idea/) (project supports this editor, but you have to pay for Django template linting)
+- [Pycharm](https://www.jetbrains.com/pycharm/) (project supports this editor, but you have to pay for Django template linting)
 - [vim](https://www.vim.org/download.php) (you are actually insane if you pick this one)
+- [neovim](https://neovim.io/) (chad text editor)
 
 ## Tools
 
