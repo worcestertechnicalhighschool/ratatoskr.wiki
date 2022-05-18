@@ -5,6 +5,7 @@ This article goes over how to push to Heroku.
 ## Through GitHub
 
 should be intuitive enough
+todo: write this
 
 ## Through Heroku Git
 
