@@ -2,11 +2,6 @@
 
 This article goes over how to push to Heroku.
 
-## Through GitHub
-
-should be intuitive enough
-todo: write this
-
 ## Through Heroku Git
 
 In the case that deploying through GitHub integration isn't an option, deploying directly through Git is always an option.
