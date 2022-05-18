@@ -4,6 +4,7 @@ This article goes over how to push to Heroku.
 
 ## Through GitHub
 
+should be intuitive enough
 
 ## Through Heroku Git
 
