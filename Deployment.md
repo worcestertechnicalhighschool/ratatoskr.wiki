@@ -12,7 +12,7 @@ todo: write this
 In the case that deploying through GitHub integration isn't an option, deploying directly through Git is always an option.
 
 1. Install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
-2. Open a terminal and login to heroku through the CLI with the `heroku login` command.
+2. Open a terminal and login to heroku through the CLI with the `heroku login` command.\
 If you are on an SSH connection, add the `-i` flag. If you do not know what an SSH connection is, you are not on an SSH connection.
 3. Cd to your preferred directory (we are going to do a `git clone`).
 4. Run `heroku git:clone -a ratatoskr-meeting-system`
