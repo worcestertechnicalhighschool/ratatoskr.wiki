@@ -20,11 +20,11 @@ SITE_URL
 
 ## Changing SITE_URL, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET in production
 
-0. Make your desired changes to these config vars
-1. On Heroku at the top right, click on the "More" dropdown next to "Open App"
-2. In the "heroku run" field, enter in `./ratatoskr/manage.py initsocialapp --config`
-3. Wait
-4. All new settings are pushed to production. Good job.
+1. Make your desired changes to these config vars
+2. On Heroku at the top right, click on the "More" dropdown next to "Open App"
+3. In the "heroku run" field, enter in `./ratatoskr/manage.py initsocialapp --config`
+4. Wait
+5. All new settings are pushed to production. Good job.
 
 ## Pushing to Production
 
