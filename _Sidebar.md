@@ -4,7 +4,7 @@
 # Maintaining
 
 [[Things-we-use]]
-[[Heroku-Maintianing]]
+[[Heroku-Maintaining]]
 [[Creating-a-dev-environment]]
 [[Documentation-Guidelines]]
 [[Calendar-Integration-Schema]]
