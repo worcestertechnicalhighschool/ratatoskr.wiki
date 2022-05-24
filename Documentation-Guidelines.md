@@ -2,7 +2,7 @@
 
 Make sure to add the page to the sidebar manually
 
-To link a page, put the name of the page in square brackets, spaces replaced with hyphens. i.e: `[[Name-of-page]]
+To link a page, put the name of the page in square brackets, spaces replaced with hyphens. i.e: `[[Name-of-page]]`
 
 # What needs to be documented
 
