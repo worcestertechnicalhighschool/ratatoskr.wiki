@@ -8,7 +8,7 @@
 DATABASE_URL
 # Gmail Credentials for ratatoskr@techhigh.us
 # The password is **NOT** the password for the ratatoskr@techhigh.us account, it is a specially generated password
-# This password is managed by going into the account settings > Security > Signing Into Other Sites > App Passwords
+# This password is managed by going into ratatoskr's Account Settings > Security > Signing Into Other Sites > App Passwords
 email
 email_password 
 # Google API application
