@@ -4,7 +4,9 @@
 ## Required Config Vars (CASE SENSITIVE)
 
 ```yaml
+# This is automatically defined by Heroku. This is how ratatoskr connects to the database
 DATABASE_URL
+# Gmail Credentials for ratatoskr@techhigh.us
 email
 email_password
 # Google API application
