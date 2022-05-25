@@ -35,6 +35,8 @@ GOOGLE_CLIENT_SECRET
 SITE_URL
 ```
 
+This command is usually ran in a production environment where variables are set. 
+
 
 
 
