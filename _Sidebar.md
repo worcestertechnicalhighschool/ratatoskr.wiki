@@ -3,15 +3,15 @@
 
 # Maintaining
 
-- [[Things-we-use]]
-- [[Heroku-Maintaining]]
-- [[Creating-a-dev-environment]]
-- [[Documentation-Guidelines]]
-- [[Calendar-Integration-Schema]]
+- [[Things we use]]
+- [[Heroku Maintaining]]
+- [[Creating a dev environment]]
+- [[Documentation Guidelines]]
+- [[Calendar Integration Schema]]
 
 # Commands
 
-- [[Command-initsocialapp]]
+- [[Command initsocialapp]]
 
 # Documentation
 
