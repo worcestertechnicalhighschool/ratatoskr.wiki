@@ -2,7 +2,7 @@
 
 ## Usage
 
-`python manage.py initsocialapp`
+`python manage.py initsocialapp [-c|--config]`
 
 ## Description
 
@@ -24,3 +24,17 @@ After prompting the user for all the needed information, the command will echo a
 Nothing is written to the database until the user says yes to the final prompt.
 
 If a socialapp is already registered, it will prompt the user if they want to override it.
+
+## [-c|--config] flag
+
+The config flag makes it so that it will take needed fields from environment variables instead of stdout. Expected environment variables include:
+
+```
+GOOGLE_CLIENT_ID
+GOOGLE_CLIENT_SECRET
+SITE_URL
+```
+
+
+
+
