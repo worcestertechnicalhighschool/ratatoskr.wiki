@@ -31,4 +31,4 @@
 - [[app\layouts\base.html]]
 - [[app\layouts\schedule_base.html]]
 - [[app\layouts\schedule_listing.html]]
-
+- [[app.signals.py]]
