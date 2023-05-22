@@ -30,5 +30,4 @@
 
 ## ratatoskr
 
-- [[ratatoskr.celery]]
 - [[ratatoskr.threadutil]]
