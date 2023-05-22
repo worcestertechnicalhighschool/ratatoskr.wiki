@@ -23,10 +23,10 @@
 - [[app.emailutil]]
 - [[app.calendarutil]]
 - [[app.templatetags.components]]
-- [[app\layouts\base.html]]
-- [[app\layouts\schedule_base.html]]
-- [[app\layouts\schedule_listing.html]]
-- [[app.signals.py]]
+- [[templates\app\layouts\base.html]]
+- [[templates\app\layouts\schedule_base.html]]
+- [[templates\app\layouts\schedule_listing.html]]
+- [[app\signals.py]]
 
 ## ratatoskr
 
