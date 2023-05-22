@@ -1,8 +1,10 @@
-## Basic Explanation
+## app.signals
 
 Signals.py is the website's security against people who are either outside the domain or are a student trying to sign in, without this file anybody would be able to sign in and create any schedule they wanted to.
 
-## Code Breakdown
+## give_staff_permission_if_staff_in_worceterschools_domain(request, user, **kwargs):
+
+Lets the user log in if they are staff in the Worcester Public Schools system.
 
 `email_user, email_domain = user.email.split("@")`
 
