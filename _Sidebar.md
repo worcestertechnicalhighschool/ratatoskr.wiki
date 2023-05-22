@@ -15,11 +15,6 @@
 
 # Documentation
 
-## ratatoskr
-
-- [[ratatoskr.celery]]
-- [[ratatoskr.threadutil]]
-
 ## app
 
 - [[app.views]]
@@ -32,3 +27,8 @@
 - [[app\layouts\schedule_base.html]]
 - [[app\layouts\schedule_listing.html]]
 - [[app.signals.py]]
+
+## ratatoskr
+
+- [[ratatoskr.celery]]
+- [[ratatoskr.threadutil]]
