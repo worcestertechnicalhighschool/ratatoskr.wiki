@@ -33,6 +33,7 @@ tip: each of these links are a direct link to the download page of the tool
 
 - You can open a PowerShell terminal in a directory by pressing <kbd>shift</kbd>+<kbd>right-click</kbd> and selecting "Open in Powershell terminal" in the right click prompt. This option is not shown when right clicking normally.
 - In VSCode, to open an integrated terminal you can press <kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>`</kbd>.
+- The .vscode and .idea folders contain config helpers for the IDEs: VSCode and IntelliJ IDEA
 
 # Setting up a Dev Environment
 
